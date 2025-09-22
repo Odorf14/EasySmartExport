@@ -1,0 +1,2 @@
+# EasySmartExport
+Exports Smart logs
